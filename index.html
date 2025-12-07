@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Bootstrap 5 CDN LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <!-- Favicon Icon -->
+    <link rel="icon" type="image/x-icon" href="https://logodix.com/logo/1718635.png">
+
+    <title>Scorotto </title>
+
+    <!-- Css Link -->
+    <link rel="stylesheet" href="css/copy.css">
+    <!-- Light Slider CDN LINK CSS  Plugin -->
+    <link type="text/css" rel="stylesheet" href="css/lightslider.css" />
+    <!-- JQUERY CDN LINK JS  Plugin -->
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <!-- Light Slider CDN LINK JS  Plugin -->
+    <script type="text/javascript" src="js/lightslider.js"></script>
+
+    <!-- Swiper Js Plugin -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!--Font-awesome  6.2 CDN LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <!--Font-awesome  4.7 CDN LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- ScrollUp Plugin Jquery -->
+<script src="js/jquery.scrollUp.min.js"></script>
+
+    <style>
+
+#scrollUp {
+    bottom: 20px;
+    right: 20px;
+    /* padding: 10px 20px;
+    background-color: #555;
+    color: #fff;
+    text-decoration: none; */
+    background-image: url("images/top.png");
+    width: 38px;
+    height: 38px;
+}
+
+        .navbar {
+            z-index: 99;
+        }
+
+        body {
+            padding-top: 8em;
+        }
+
+        .sliderFade {
+            animation: fade 0.5s ease;
+        }
+
+        .back {
+            background-color: rgb(255, 218, 10);
+            height: 450px;
+        }
+
+        .footer-links
+{
+  padding-left:0;
+  list-style:none
+}
+.footer-links li
+{
+  display:block
+}
+.footer-links a
+{
+  color:white;
+}
+.footer-links a:active,.footer-links a:focus,.footer-links a:hover
+{
+  color:white;
+  text-decoration:underline;
+}
+.footer-links.inline li
+{
+  display:inline-block
+}
+.site-footer .social-icons
+{
+  text-align:right
+}
+.site-footer .social-icons a
+{
+  width:40px;
+  height:40px;
+  line-height:40px;
+  margin-left:6px;
+  margin-right:0;
+  border-radius:100%;
+  background-color:#33353d
+}
+.copyright-text
+{
+  margin:0
+}
+@media (max-width:991px)
+{
+  .site-footer [class^=col-]
+  {
+    margin-bottom:30px
+  }
+}
+@media (max-width:767px)
+{
+  .site-footer
+  {
+    padding-bottom:0
+  }
+  .site-footer .copyright-text,.site-footer .social-icons
+  {
+    text-align:center
+  }
+}
+
+@media (max-width:767px)
+{
+ 
+}
+@media screen and (max-width: 600px) {
+    .col-75 {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+.col-80 {
+  float: left;
+  /* width: 75%; */
+  margin-top: 6px;
+}
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 0px;
+  resize: vertical;
+}
+    </style>
+</head>
+
+<body>
+
+
+    <!-- NAVIGATION BAR -->
+
+
+    <section>
+        <nav class="navbar navaigation navbar-expand-lg navbar-light bg-white position-absolute top-0 start-0 w-100 ">
+            <div class="container">
+                <a class="navbar-brand d-lg-none" href="#"><img src="images/favicon.png"
+                        width="30px">&nbsp;&nbsp;&nbsp;<b style="font-size: 26px;">SCOROTTO</b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarcontent"
+                    style="color: transparent;">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse p-2 flex-column" id="navbarcontent">
+                    <div class="d-flex justify-content-center justify-content-lg-between flex-column flex-lg-row w-100">
+
+                        <!-- search bar -->
+
+                        <form action="" class="d-block pb-2">
+
+                            <button class="btn btn-outline-dark" type="submit">
+                                <a href="#"><i class="fa fa-whatsapp" style="color: green;"></i></a>
+                            </button>
+                            <button class="btn btn-outline-dark" type="submit">
+                                <a href="#"><i class="fa fa-facebook" style="color: steelblue;"></i></a>
+                            </button>
+                            <button class="btn btn-outline-dark" type="submit">
+                                <a href="#"><i class="fa fa-instagram" style="color: palevioletred;"></i></a>
+                            </button>
+
+                            <button class="btn btn-outline-dark" type="submit">
+                                <a href="#"><i class="fa fa-twitter" style="color: rgb(2, 183, 255);"></i></a>
+                            </button>
+                        </form>
+                        <!-- search bar end -->
+
+                        <a href="#" class="navbar-brand d-none d-lg-block"><img src="images/favicon.png"
+                            width="30px">&nbsp;<b style="font-size:20px;">SCOROTTO</b></a>
+                        <ul class="navbar-nav">
+
+                            <li class="nav-item d-flex align-items-center">
+                                <a href="#" class="nav-link mx-2 "><button class="Book-Appointment">Buy Now</button></a>
+                            </li>
+
+                            <li class="nav-item d-flex align-items-center">
+                                <a href="Our Products/Sign.html" class="navlink mx-2" style="text-decoration: none;color: black;"><i
+                                        class="fa fa-user-o" style="font-size:25px; color:black;"></i></a>
+                            </li>
+                            <!-- <li class="nav-item d-flex align-items-center">
+                                <a href="#" class="nav-link mx-2 "><i class='fas fa-search' 
+                                        style='font-size:25px;color:black;'></i></a>
+                            </li> -->
+                          
+                        </ul>
+                    </div>
+
+
+                    <div class="d-block w-100 ">
+                        <ul class="navbar-nav d-flex justify-content-center pt-3">
+                            <li class="nav-item mx-2">
+                                <a href="index.html" class="nav-link" style="color: black;">
+                                    Home
+                                </a>
+                            </li>
+                            <!-- <li class="nav-item dropdown mx-2">
+                                <a href="#Naildesign" class="nav-link btn dropdown-toggle" style="color: black;" type="button"
+                                    id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Nail Art Design
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                    <li><a class="dropdown-item" href="#Halloween"><b>(Halloween) Nail Design</b>
+                                               <br><img
+                                                src="https://static.wixstatic.com/media/fd494b_ebd1eb8abee84cd884ac8063446f2f6c~mv2.jpg/v1/fill/w_84,h_84,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/fd494b_ebd1eb8abee84cd884ac8063446f2f6c~mv2.jpg"
+                                                alt="" width="100px" height="60px"></a></li>
+                                    <li><a class="dropdown-item" href="#geometric"><b>(Geometric) Nail Design</b>
+                                               <br><img
+                                                src="https://static.wixstatic.com/media/fd494b_c730988eae3e4e9495fab3bbcecfd400~mv2.jpg/v1/fill/w_84,h_84,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/fd494b_c730988eae3e4e9495fab3bbcecfd400~mv2.jpg"
+                                                alt="" width="100px" height="60px"></a></li>
+                                    <li><a class="dropdown-item" href="#floral"><b>(Floral) Nail Design</b><br><img
+                                                src="https://static.wixstatic.com/media/fd494b_38f461fb08cf4176acb1eb1dca83fa3a~mv2.jpg/v1/fill/w_84,h_84,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/fd494b_38f461fb08cf4176acb1eb1dca83fa3a~mv2.jpg"
+                                                alt="" width="100px" height="60px"></a></li>
+                                    <li><a class="dropdown-item" href="#ombré"><b>(Ombré) Nail Design</b><br><img
+                                                src="https://static.wixstatic.com/media/fd494b_a5b85474ab3044d3b39dfbf35d75c147~mv2.jpg/v1/fill/w_84,h_84,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/fd494b_a5b85474ab3044d3b39dfbf35d75c147~mv2.jpg"
+                                                alt="" width="100px" height="60px"></a></li>
+                                                <li><a class="dropdown-item" href="#Colored"><b>(Colored-Tip) Nail Design</b><br><img
+                                                    src="https://static.wixstatic.com/media/fd494b_a5b85474ab3044d3b39dfbf35d75c147~mv2.jpg/v1/fill/w_84,h_84,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/fd494b_a5b85474ab3044d3b39dfbf35d75c147~mv2.jpg"
+                                                    alt="" width="100px" height="60px"></a></li>
+                                </ul> 
+                            </li> -->
+
+
+                            <li class="nav-item mx-2">
+                                <a href="#ourproduct" class="nav-link" style="color: black;">
+                                    Our Products
+                                </a>
+                            </li>
+                            <li class="nav-item mx-2">
+                                <a href="#Gallery" class="nav-link" style="color: black;">
+                                    Blogs
+                                </a>
+                            </li>
+                            <li class="nav-item mx-2">
+                                <a href="#about" class="nav-link" style="color: black;">
+                                    About Us
+                                </a>
+                            </li>
+                            <li class="nav-item mx-2">
+                                <a href="Our Products/Sign.html" class="nav-link" style="color: black;">
+                                    Contact Us
+                                </a>
+
+                            </li>
+
+                            <li class="nav-item mx-2">
+                                <a href="#more-catagoies" class="nav-link" style="color: black;">
+                                    More
+                                </a>
+
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+
+    <!-- NAVIGATION BAR END-->
+
+
+
+    <!-- CAROUSEL SLIDER  -->
+
+
+    <section>
+        <div class="sliderFade swiper mySwiper">
+            <div class="content swiper-wrapper">
+                <div class="slides swiper-slide" style="background-color:black;">
+                    <img src="https://www.anveya.com/cdn/shop/articles/Coarse_pink_Himalayan_salt_1570326337_3_RESIZED_1.jpg?v=1607064091" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Himalayan Salt <br>Good for?</h1>
+                        <span></span>
+                        <p>This special type of salt has a unique combination of minerals, including magnesium, calcium, and potassium, that help to stimulate circulation and detoxify the body. As a result, it can help to flush out toxins, reduce puffiness and bloating, and help keep your skin looking soft and healthy.</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color:black;">
+                    <img src="https://chiltanpure.com/cdn/shop/articles/10-surprisingly-benefits-of-himalayan-pink-salt-lamp-382428.jpg?v=1667196189" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Himalayan Salt Lamps do?</h1>
+                        <span></span>
+                        <p>When you light them, they give out a warm, reddish-pink glow. Sellers of these decorative pieces say they do more than light up a room. They claim the lamps can boost mood, improve sleep, ease allergies, help people with asthma breathe better, and clean the air, among other benefits.</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color:black;">
+                    <img src="https://i.etsystatic.com/10795275/r/il/f00eec/3682813057/il_570xN.3682813057_pmxp.jpg" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Good to sleep with a<br> Himalayan salt lamp on?</h1>
+                        <span></span>
+                        <p>The salt helps to filter the air and remove toxins, making it easier for you to breathe. Deeper, more restful sleep. Another surprising benefit of Himalayan salt is that it can help to improve your sleep. If you suffer from insomnia or other sleep disorders, the salt can help to promote deeper and more restful sleep.</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color:black;">
+                    <img src="https://cdn.shopify.com/s/files/1/2507/6008/files/himalayan_salt_480x480.png?v=1700728497" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Salt is healthiest?</h1>
+                        <span></span>
+                        <p>Unrefined options such as sea salt, Himalayan, Celtic, and Kosher might contain slightly less sodium and more trace minerals than table salt, but the difference between these unrefined types is so small that there is little reason to choose one over the other from a health perspective.</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color:black;">
+                    <img src="https://selectsalt.com/wp-content/uploads/2022/02/Himalayan-Salt-Product-Catalogue-2.jpg" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Salt is best for cooking</h1>
+                        <span></span>
+                        <p>While there are many varieties of salt available, most home cooks only need two types of salt on hand: kosher salt, to use while cooking, and a finishing salt, to sprinkle over food just before serving. Ditch the shaker and keep salt in a small bowl (aka saltcellar).</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color:rgb(2, 2, 2);">
+                    <img src="https://selectsalt.com/wp-content/uploads/2022/03/Himalayan-Salt-Product-Catalogue-6.jpg" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;">Himalayan salt better<br> than sea salt? </h1>
+                        <span></span>
+                        <p>Since Himalayan Salt is hand-mined and ground, it is even more natural than Sea Salt because it forms all naturally. On top of that, it also has traces of more beneficial minerals than Sea Salt. It has all 84 essential trace elements required by the body.</p>
+                    </div>
+                </div>
+                <div class="slides swiper-slide" style="background-color: black;">
+                    <img src="https://cdn.shopify.com/s/files/1/0045/3283/0294/files/salt_pixels_2048x2048.png?v=1572547810" alt="">
+                    <div class="img_overlay">
+                        <h1 style="font-family:'' ;"> Himalayan salt from <br>Pakistan?</h1>
+                        <span></span>
+                        <p>Himalyan salt is mined in Pakistan's northern Punjab region at the famous Khewra Salt Mine.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-next swiper-btn" style="font-size: 50px;"></div>
+            <div class="swiper-button-prev swiper-btn"></div>
+            <div class="swiper-scrollbar"></div>
+        </div>
+    </section>
+
+
+    <!-- CAROUSEL SLIDER END-->
+
+
+
+     <!-- Our Products -->
+
+   <section id="ourproduct">
+    <div class="container mt-5" >
+            <h1 class="text-uppercase-center mb-4 " style="text-align: left;"><b>Our Products</b></h1>
+        <div class="row mt-5 mb-5 " >
+            <div class="col-lg-4" id="Products-items">
+               <ul>
+                <a href="Our Products/Animal Salt Lamp.html">
+                    <li>Himalayan Salt Lamps</li>
+                   </a>
+                   <a href="Our Products/Salt Tiles.html">
+                    <li>Himalayan Salt Tiles</li>
+                   </a>
+                   <a href="Our Products/Salt Bricks.html">
+                    <li>Himalayan Salt Bricks</li>
+                   </a>
+                   <a href="Our Products/Edible salt.html">
+                    <li>Himalayan Edible Salt </li>
+                   </a>
+                   <a href="Our Products/Salt Jars & Pouches.html">
+                    <li>Pink Edible Salt Jar & Pouches</li>
+                   </a>
+                   <a href="Our Products/Salt Cooking Slab.html">
+                    <li>Pink Salt Cooking Slab</li>
+                   </a>
+                   <a href="Our Products/Animal Lick Salt.html">
+                    <li>Animal Lick Salt</li>
+                   </a>
+                   <a href="Our Products/Compressed Animal Lick Salt.html">
+                    <li>Compressed Animal Lick Salt</li>
+                   </a>
+                   <a href="Our Products/Salt Bath.html">
+                    <li>Himalayan Salt Bath</li>
+                   </a>
+                   <a href="Our Products/Salt Crockery.html">
+                    <li>Himalayan Salt Crockery</li>
+                   </a>
+                   <a href="Our Products/Aromatherapy Himalayan Salt.html">
+                    <li>Aromatherpy Salt Lamp</li>
+                   </a>
+                   <a href="Our Products/Salt Candle Holder.html">
+                    <li>Himalayan Salt Candle Holder</li>
+                   </a>
+               </ul>
+            </div>
+
+            <div class="col-lg-4" id="Products-items">
+                <ul>
+                 <a href="Our Products/Geometrical Salt Lamp.html">
+                     <li>Geometrical Salt Lamps</li>
+                    </a>
+                    <a href="Our Products/Animal Salt Lamp.html">
+                     <li>Animal Himalayan Salt Lamps</li>
+                    </a>
+                    <a href="Our Products/USB Himalayan Salt Lamp.html">
+                     <li>USB Himalayan Salt Lamps</li>
+                    </a>
+                    <a href="Our Products/Salt Lamp Fire Bowl.html">
+                     <li>Himalayan Salt Lamp Fire Bowl </li>
+                    </a>
+                    <a href="Our Products/Salt Night Lamp.html">
+                     <li>Himalayan Salt Night Lamps</li>
+                    </a>
+                    <a href="Our Products/Salt Iron Basket.html">
+                     <li>Himalayan Salt Iron Baskets</li>
+                    </a>
+                    <a href="Our Products/Salt Basket.html">
+                     <li>Himalayan Salt Baskets</li>
+                    </a>
+                    <a href="Our Products/Himalayan Salt Diffuser.html">
+                     <li>Himalayan Salt Diffuser</li>
+                    </a>
+                    <a href="">
+                     <li>Himalayan Salt Foot Detox</li>
+                    </a>
+                    <a href="Our Products/Geometrical Shapes Salt.html">
+                        <li>Geometrical Shapes Salt Candles</li>
+                       </a>
+                </ul>
+             </div>
+        </div>
+    </div>
+   </section>
+
+
+
+<!--  Contact  Form -->
+
+    <section id="contactus">
+     <div class="mt-2" >
+        <div class="text-black text-center text-lg-start" style="background-color: rgb(230, 229, 229);">
+            <div class="container p-5">
+                <div class="row mt-4">
+                    <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+                        <h5 class="text-uppercase mb-4"><b>Send Your Enquiry<br> Today!</b></h5>
+                        <p>Get The Latest Sales,
+                            New Releases And More ...</p>
+
+                        <iframe src="https://www.google.com/maps/d/embed?mid=10xfmDRnEHAeV68hGzjbc00-F8Ok&hl=en_US&ehbc=2E312F" width="300" height="380" style="background-color: black;" class="location-iframe"></iframe>
+                    </div>
+
+
+
+                    <div class="col-lg-8 col-md-12 mb-4 mb-md-0  p-5 " style="background-color: white; display: px;">
+                        <form action="#">
+                        <label style="border: 1px solid black; padding: 5px;">Your Email Address</label><br>
+                        <input type="email" name="email" placeholder="" required class="email" style="border: 1px solid black; padding: 10px;">
+                              <br>
+                        <label style="border: 1px solid black; padding: 5px;">Your Phone Number</label><br>
+                        <input type="number" name="Number" placeholder="" required class="email" style="border: 1px solid black; padding: 10px;">
+                       
+                           <div class="row">
+                            
+                            <div class="col-80">
+                              <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+                            </div>
+                          </div>
+                            <!-- <div class="accordion accordion-flush" id="accordionFlushExample">
+                                <div class="accordion-item">
+                                  <h2 class="accordion-header" id="flush-headingOne">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne" style="background-color:white;">
+                                     <b> Content Option</b>
+                                    </button>
+                                  </h2>
+                                  <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the first item's accordion body.</div>
+
+                                    <p><b>Catagories of Nail design</b></p>
+                                    <input type="checkbox" name="#" id="" class="mx-3 ">&nbsp;(Halloween)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3 ">&nbsp;(Geometric)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3 ">&nbsp;(Floral)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3 ">&nbsp;(Ombré)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3 ">&nbsp;(Colored-Tip)<br>
+
+                                    <br>
+                                    <hr>
+
+                                    <p><b>Catagories of Nail design for Kids</b></p>
+                                    <input type="checkbox" name="#" id="" class="mx-3">&nbsp;(Halloween)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3">&nbsp;(String Floral)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3">&nbsp;(Cartoon)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3">&nbsp;(Disney princess)<br>
+                                    <input type="checkbox" name="#" id="" class="mx-3">&nbsp;(Gold Glitter)<br>
+                                  </div>
+                                </div>
+                              </div> -->
+                              <hr>
+
+                              <center><button type="submit" name="submit" class="sign-button"><i class='far fa-envelope'></i>&nbsp;&nbsp;Sign Me up</button></center>
+                            </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+     </div>
+    </section>
+
+<!--  Contact  Form -->
+
+
+
+
+  
+
+            <footer>
+                <!-- #6328e0;;-->
+                <div class="mt-5">
+        
+                    <footer class="text-white text-center text-lg-start"
+                        style="background-color:black;">
+                        <!-- container -->
+                        <div class="container p-5">
+                            <!---- row-->
+                            <div class="row mt-4">
+                                <!-- column-->
+                                <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+                                    <h5 class="text-uppercase mb-4 "><img src="https://logodix.com/logo/1718635.png"
+                                            width="30px">&nbsp;&nbsp;<b>Scorotto LLc</b></h5>
+                                            <p>
+                                                One of the Largest Manufacturer and Exporter of Himalayan Natural Salt and products from Pakistan.
+                                            </p>
+                
+                                            <p>
+                                                We offer 100% pure Himalayan Natural Salt and we also provide private packaging and labelling according to your need.
+                                            </p>
+        
+                                    <div class="mt-4">
+                                        <!-- Facebook -->
+                                        <a type="button" class="btn btn-floating btn btn-lg"><i
+                                                class="fab fa-facebook-f"></i></a>
+                                        <!-- Dribbble -->
+                                        <a type="button" class="btn btn-floating btn btn-lg"><i class="fab fa-dribbble"></i></a>
+                                        <!-- Twitter -->
+                                        <a type="button" class="btn btn-floating btn btn-lg"><i class="fab fa-twitter"></i></a>
+                                        <!-- Google + -->
+                                        <a type="button" class="btn btn-floating btn btn-lg"><i
+                                                class="fab fa-google-plus-g"></i></a>
+                                        <!-- Linkedin -->
+                                    </div>
+                                </div>
+                                <!-- column-->
+        
+                                <!-- column-->
+                                <div class="col-lg-4 col-md-6 mb-4 mb-md-0 mt-4">
+                                  
+        
+                                    <ul class="fa-ul" style="margin-left: 4.65em;">
+                                        <li class="mb-3">
+                                            <span class="fa-li"><i class="fas fa-home"></i></span><span class="ms-2">spa
+                                                maripur.karachi</span>
+                                        </li>
+                                        <li class="mb-3">
+                                            <span class="fa-li"><i class="fas fa-envelope"></i></span><span
+                                                class="ms-2">nailuxe@gmail.com</span>
+                                        </li>
+                                        <li class="mb-3">
+                                            <span class="fa-li"><i class="fas fa-phone"></i></span><span class="ms-2">+ 03 234
+                                                567 88</span>
+                                        </li>
+                                        <li class="mb-3">
+                                            <span class="fa-li"><i class="fas fa-print"></i></span><span class="ms-2">+ 03 234
+                                                567 89</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- column-->
+        
+        
+                                 <!-- column-->
+                                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0 mt-4">
+                                  
+        
+                                    <h5 class="text-uppercase mb-4">Quick Links</h5>
+                                    <ul class="footer-links">
+                                        <li><a href="http://scanfcode.com/sitemap/">Home</a></li>
+                                      <li><a href="http://scanfcode.com/about/">About Us</a></li>
+                                      <li><a href="http://scanfcode.com/contact/">Contact Us</a></li>
+                                      <li><a href="http://scanfcode.com/contribute-at-scanfcode/">Blogs</a></li>
+                                      <li><a href="http://scanfcode.com/privacy-policy/">FAQs</a></li>
+                                </div>
+                                <!-- column-->
+        
+                            </div>
+                            <!-- row-->
+                        </div>
+                        <!-- container -->
+        
+                        <!-- Copyright -->
+                        <hr>
+                        <div class="text-center text-white p-4" style="background-color: black">
+        
+                            © 2001 Copyright:
+                            <a class="text-white" href="#">Nailuxe.com</a>
+                        </div>
+                        <!-- Copyright -->
+                    </footer>
+        
+                </div>
+                <!-- End of .container -->
+            </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/sliderjquery.js"></script>
+
+      <!-- ScrollUp Plugin Jquery -->
+      <script>
+        $(function () {
+          $.scrollUp({
+              scrollText: 'top',
+              scrollImg: true,      
+          });
+        });
+      </script>
+    
+</body>
+
+</html>
